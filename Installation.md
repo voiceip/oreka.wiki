@@ -1,5 +1,3 @@
-## Installation Steps
-
 Oreka installation comprises of 2 mandatory components (orkaudio & orktrack)  & one optional component (orkweb)
 
 ## _Orkaudio_
