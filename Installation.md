@@ -58,7 +58,7 @@ mkdir /var/log/orkweb
 chown -Rv tomcat8:adm /var/log/orkweb/
 ```
 
-4. Deploy `orktrack.war` to tomcat ROOT folder, and restart tomcat.
+4. Deploy `orktrack.war` to tomcat `webapps` folder, and restart tomcat.
 
 ## _Orkweb_
 
@@ -66,4 +66,4 @@ Install orkweb using the following steps:
 
 1. Follow steps `1`-`3` of `orktrack`.
 
-2. Deploy `orkweb.war` to tomcat ROOT folder, and restart tomcat.
+2. Deploy `orkweb.war` to tomcat `webapps` folder, and restart tomcat.
