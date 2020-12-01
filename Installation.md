@@ -40,7 +40,7 @@ docker run -itd --net=host --restart=always --privileged=true -v /var/log/orkaud
 
 Install orktrack using the following steps:
 
-1. Install MySQL & Tomcat
+1. Install MySQL & Tomcat (>8.5)
 
 ```bash
 apt-get install mysql-server-5.7 mysql-client-5.7
@@ -51,10 +51,19 @@ apt install tomcat8
 
    Create the folder `/etc/oreka` and create the following files `database.hbm.xml` [example](https://github.com/voiceip/oreka/blob/master/orkbasej/src/resources/database.hbm.xml), `logging.properties` [example](https://github.com/voiceip/oreka/blob/master/orkbasej/src/resources/logging.properties),  `logging.xml` [example](https://github.com/voiceip/oreka/blob/master/orkbasej/src/resources/logging.xml), `orktrack.config.xml` [example](https://github.com/voiceip/oreka/blob/master/orktrack/orktrack.config.xml) and configure them as per your need. 
 
-3. Deploy `orktrack.war` to tomcat ROOT folder, and restart tomcat.
+3. Create the log folders. 
+
+```
+mkdir /var/log/orkweb
+chown -Rv tomcat8:adm /var/log/orkweb/
+```
+
+4. Deploy `orktrack.war` to tomcat ROOT folder, and restart tomcat.
 
 ## _Orkweb_
 
 Install orkweb using the following steps:
 
-[TODO]
+1. Follow steps `1`-`3` of `orktrack`.
+
+2. Deploy `orkweb.war` to tomcat ROOT folder, and restart tomcat.
