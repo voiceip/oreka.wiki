@@ -55,7 +55,7 @@ apt install tomcat8
 
 ```
 mkdir /var/log/orkweb
-chown -Rv tomcat8:adm /var/log/orkweb/
+chown -Rv tomcat8:admin /var/log/orkweb/
 ```
 
 4. Deploy `orktrack.war` to tomcat `webapps` folder, and restart tomcat.
