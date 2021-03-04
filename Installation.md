@@ -47,18 +47,20 @@ apt-get install mysql-server-5.7 mysql-client-5.7
 apt install tomcat8
 ```
 
-2. Proceed with configuration
+2. Create database `oreka`
+
+3. Proceed with configuration
 
    Create the folder `/etc/oreka` and create the following files `database.hbm.xml` [example](https://github.com/voiceip/oreka/blob/master/orkbasej/src/resources/database.hbm.xml), `logging.properties` [example](https://github.com/voiceip/oreka/blob/master/orkbasej/src/resources/logging.properties),  `logging.xml` [example](https://github.com/voiceip/oreka/blob/master/orkbasej/src/resources/logging.xml), `orktrack.config.xml` [example](https://github.com/voiceip/oreka/blob/master/orktrack/orktrack.config.xml) and configure them as per your need. 
 
-3. Create the log folders. 
+4. Create the log folders. 
 
 ```
 mkdir /var/log/orkweb
 chown -Rv tomcat8:admin /var/log/orkweb/
 ```
 
-4. Deploy `orktrack.war` to tomcat `webapps` folder, and restart tomcat.
+5. Deploy `orktrack.war` to tomcat `webapps` folder, and restart tomcat.
 
 ## _Orkweb_
 
