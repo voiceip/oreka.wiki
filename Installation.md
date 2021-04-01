@@ -70,3 +70,5 @@ Install orkweb using the following steps:
 1. Follow steps `1`-`3` of `orktrack`.
 
 2. Deploy `orkweb.war` to tomcat `webapps` folder, and restart tomcat.
+
+3. Login using default credentials username : `admin`  password: `admin` 
