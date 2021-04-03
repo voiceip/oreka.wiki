@@ -6,8 +6,8 @@ OS Compatibility
 
 | OS | Version  |  Variant | 
 |--------------|----------|----------|
-| Ubuntu  |  16.x - 20.x | Native Support  |  
-| Debian  | 9 - 10  | Native Support  | 
+| Ubuntu  |  16.x , 18.x, 20.x | Native Support  |  
+| Debian  | 9 , 10  | Native Support  | 
 | Debian  | <= 8   | Docker Support  | 
 | CentOS  | any  | Docker Support  |  
 | Windows  | -  | Not Maintained |  
