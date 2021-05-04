@@ -147,7 +147,7 @@ $ curl http://{recorderIp}:59160/livestream/streamcalls
 {
   "streamCalls": [
     "98c5fac6-25fb-4f73-a224-31c6135cd679",
-    " 23fdd9cd-b048-4baa-8003-767d51a937b0"
+    "23fdd9cd-b048-4baa-8003-767d51a937b0"
   ]
 }
 ```
