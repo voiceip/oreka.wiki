@@ -62,7 +62,17 @@ Downmixing refers to combining multiple audio channels into a single stereo outp
 ### Sample NGINX Configuration 
 
 ```conf
-events {}
+load_module modules/ngx_rtmp_module.so;
+
+user  nginx;
+worker_processes  1;
+
+error_log  /var/log/nginx/error.log warn;
+pid        /var/run/nginx.pid;
+
+events {
+    worker_connections  1024;
+}
 
 rtmp {
     server {
