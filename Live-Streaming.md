@@ -100,7 +100,11 @@ http {
 
             # Use this stylesheet to view XML as web page
             # in browser
-            rtmp_stat_stylesheet stat.xsl;
+            rtmp_stat_stylesheet rtmp_stat.xsl;
+        }
+
+        location /rtmp_stat.xsl {
+            root /usr/lib/nginx/modules/;
         }
     }
 }
