@@ -3,11 +3,12 @@
 ### Features
 - Real-time media streaming over an RTMP endpoint that can be played using any player supporting the RTMP stream. 
 - Stereo Stream Support.
+- Supported for PCMA, PCMU, G711 Codecs.
 
 
 ### Non Functional Requirements
 - The feature would be available on-demand and can be enabled/disabled using an HTTP API.
-- It would be enabled/disabled based on the call segment UUID (this is not the call UUID).
+- It can be enabled/disabled based on the SIP-Call UUID.
 - It may be possible to do this via alternate identifiers if passed in sip headers, but this would be a future development task.
 - Each call would have a unique RTMP URL while streaming, which would be provided in the enable/disable HTTP call.
 - There would be no transcoding done by the streaming service, and the receiver would have to transcode if any.
@@ -18,7 +19,7 @@ Orkaudio provides a Filter Interface. A Filter is a black box that takes media c
 
 ## LiveStreamFilter
 
-LiveStreamFilter is an implementation of Orkaudio's Filter Interface. It captures the incomming audio chunks, processes them to stereo stream chunks, and ingests them to an RTMP server. For every live call, an object of LiveStreamFilter is instantiated. The RTMP server then exposes a unique RTMP URL [rtmp://<rtmpServer>:<rtmpPort>/live/<nativeCallId>] for each call that can be used to live-stream audio on any RTMP-supported player. 
+LiveStreamFilter is an implementation of Orkaudio's Filter Interface. It captures the incoming audio chunks, processes them to stereo stream chunks, and ingests them to an RTMP server. For every live call, an object of LiveStreamFilter is instantiated. The RTMP server then exposes a unique RTMP URL [rtmp://<rtmpServer>:<rtmpPort>/live/<nativeCallId>] for each call that can be used to live-stream audio on any RTMP-supported player. 
 
 ### HLD
 
