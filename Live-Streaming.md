@@ -52,8 +52,9 @@ Downmixing refers to combining multiple audio channels into a single stereo outp
 <!-- LiveStreamFilter Configuration -->
 <CapturePortFilters>LiveStreamFilter</CapturePortFilters>
 <!-- RTMP Endpoint to which the streams would be published. Refer to nginx config for example -->
-<RTMPServerEndPoint>127.0.0.1</RTMPServerEndPoint>
-<RTMPServerPort>1935</RTMPServerPort>
+<RTMPServerEndPoint>127.0.0.1:1935/live</RTMPServerEndPoint>
+<!-- By default start streaming of all calls. use this judiciously -->
+<LiveStreamAllCalls>true</LiveStreamAllCalls> 
 <LiveStreamingServerPort>59160</LiveStreamingServerPort>
 <LiveStreamingQueueFlushThresholdSeconds>30</LiveStreamingQueueFlushThresholdSeconds>
 <!-- End of LiveStreamFilter Configuration -->
