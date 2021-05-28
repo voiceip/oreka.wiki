@@ -57,7 +57,9 @@ Downmixing refers to combining multiple audio channels into a single stereo outp
 <!-- By default start streaming of all calls. use this judiciously -->
 <LiveStreamAllCalls>true</LiveStreamAllCalls> 
 <LiveStreamingServerPort>59160</LiveStreamingServerPort>
-<LiveStreamingQueueFlushThresholdSeconds>30</LiveStreamingQueueFlushThresholdSeconds>
+<!-- Maximum buffer per channel, when other channel is not available, 
+when threshold is breached, the stream is emitted out with silent other channel -->
+<LiveStreamingQueueFlushThreshold>500</LiveStreamingQueueFlushThreshold>
 <!-- End of LiveStreamFilter Configuration -->
 ```
 
