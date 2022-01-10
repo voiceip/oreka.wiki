@@ -170,3 +170,10 @@ $ curl http://{recorderIp}:59160/livestream/streamcalls
 }
 ```
  
+## Play Stream
+
+You can use any player which supports rtmp stream and g711 codec to listen to the streams. We usually use [ffplay](https://ffmpeg.org/ffplay.html) to play the streams
+
+```
+ffplay rtmp://172.16.176.65:1935/live/139b90ff-36e4-44f1-a581-9184b3988bdf
+```
