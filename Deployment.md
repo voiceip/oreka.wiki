@@ -1,6 +1,6 @@
 Oreka (orkaudio) can be deployed in various topologies 
 
-## Passive Mirroring
+## Traffic Mirroring
 
 ### Private/Enterprise Data Center 
 
