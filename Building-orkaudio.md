@@ -6,8 +6,7 @@ You can build the `orkaudio` source code on your system by running the following
 ```bash
 
 #install dependencies
-apt-get install -y build-essential libtool automake git cmake libboost-dev libpcap-dev libsndfile1-dev \ 
-libapr1-dev libspeex-dev liblog4cxx10-dev libace-dev libopus-dev libxerces-c3.1 libxerces-c3-dev libssl-dev libboost-all-dev
+apt-get install -y build-essential libtool automake git cmake libboost-dev libpcap-dev libsndfile1-dev libapr1-dev libspeex-dev liblog4cxx-dev libace-dev libopus-dev libxerces-c3-dev libssl-dev libboost-all-dev libcap-dev libdw-dev libunwind-dev libbackward-cpp-dev
 
 #build silk dependency
 mkdir -p /opt/silk
@@ -18,9 +17,8 @@ CFLAGS='-fPIC' make all
 
 #build opus dependency
 mkdir -p /opt/opus
-git clone  https://github.com/xiph/opus.git /opt/opus
+git clone --depth 1 --branch v1.2.1 https://github.com/xiph/opus.git /opt/opus
 cd /opt/opus
-git checkout v1.2.1
 ./autogen.sh
 ./configure --enable-shared --with-pic --enable-static
 make
@@ -35,22 +33,21 @@ ln -s /usr/include/opus /opt/opus/include/opus
 mkdir -p /opt/bcg729
 git clone --depth 1 https://github.com/BelledonneCommunications/bcg729.git /opt/bcg729
 cd /opt/bcg729
-cmake . -DCMAKE_INSTALL_PREFIX=/usr
+cmake . -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=/usr/lib
 make
 make install
 
 #make orkbase
 cd /oreka-src/orkbasecxx
 autoreconf -i
-./configure CXX=g++
+./configure
 make
 make install
 
 #orkaudio
-
 cd /oreka-src/orkaudio
 autoreconf -i
-./configure CXX=g++
+./configure
 make
 make install
 ```
